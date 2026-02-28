@@ -1,0 +1,29 @@
+.chat-Item{
+    display:flex;
+    border-bottom: 1px solid var(--border-color);
+    padding: 4px;
+    text-decoration: none;
+    color: black;
+    justify-content: space-between;
+    width:98%;
+}
+.ava{
+    height: 50px;
+    width:50px;
+    background-size:cover ;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+.preview {
+    display: flex;
+    flex-direction: column;
+    padding: 2px 8px;
+    flex-grow: 1;
+    width: 50%;
+}
+.nickname {
+    font-weight: bold;
+}
+.meta {
+    flex-shrink: 0;
+}
